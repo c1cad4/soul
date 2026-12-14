@@ -1,28 +1,16 @@
+[**◈ C1CAD4**](https://github.com/c1cad4)　/　`MEMORY`　/　`RUST`
+
 # soul
 
-> Типы локальной памяти, фактов обучения и графа знаний.
+**Give a local memory a source and a place in a graph.**
 
-[![CI](https://github.com/c1cad4/soul/actions/workflows/ci.yml/badge.svg)](https://github.com/c1cad4/soul/actions/workflows/ci.yml)
+Start with the farm observation in `Memory`. Compare its fields with `LearningFact`, `GraphNode` and `GraphLink` before mapping records into your own storage.
 
-[Карта экосистемы](https://github.com/c1cad4/cybOS) · [Архитектура](docs/ECOSYSTEM.md) · [Интеграция в cybOS](https://github.com/c1cad4/CybOS-demo)
-
-## Назначение
-
-Типы локальной памяти, фактов обучения и графа знаний. Этот репозиторий владеет своей областью; приложение и его UI остаются в `CybOS-demo`.
-
-## Начать работу
-
-Репозитории размещаются рядом в одной рабочей папке. Для полного окружения используйте `cybOS/tools/bootstrap.py` и `cybLaunch/launcher.py`; точные ревизии публикуются в lock-файлах интегратора.
-
-```bash
-cd soul
-cargo test --locked -j 4
+```sh
+cargo test --locked
 cargo run --locked --example demo
 ```
 
-## Структура
+---
 
-- `src/` — публичная библиотека и её тесты.
-- `Cargo.lock` — воспроизводимые зависимости.
-- `examples/` — небольшой проверяемый пример; данные с меткой demo являются фикстурами.
-- `docs/ECOSYSTEM.md` — границы компонента и связи.
+[Demo](examples/demo.rs) · [Source](src/) · [Integration](docs/ECOSYSTEM.md)
